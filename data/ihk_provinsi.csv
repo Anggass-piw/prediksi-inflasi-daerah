@@ -1,0 +1,673 @@
+province,date,ihk
+DKI Jakarta,2018-01-01,100.65
+DKI Jakarta,2018-02-01,100.7
+DKI Jakarta,2018-03-01,101.4
+DKI Jakarta,2018-04-01,101.84
+DKI Jakarta,2018-05-01,102.34
+DKI Jakarta,2018-06-01,103.13
+DKI Jakarta,2018-07-01,103.79
+DKI Jakarta,2018-08-01,104.23
+DKI Jakarta,2018-09-01,104.48
+DKI Jakarta,2018-10-01,104.99
+DKI Jakarta,2018-11-01,105.53
+DKI Jakarta,2018-12-01,106.26
+DKI Jakarta,2019-01-01,107.19
+DKI Jakarta,2019-02-01,107.63
+DKI Jakarta,2019-03-01,108.2
+DKI Jakarta,2019-04-01,108.76
+DKI Jakarta,2019-05-01,109.49
+DKI Jakarta,2019-06-01,110.53
+DKI Jakarta,2019-07-01,111.29
+DKI Jakarta,2019-08-01,112.01
+DKI Jakarta,2019-09-01,112.1
+DKI Jakarta,2019-10-01,112.78
+DKI Jakarta,2019-11-01,113.33
+DKI Jakarta,2019-12-01,113.99
+DKI Jakarta,2020-01-01,114.73
+DKI Jakarta,2020-02-01,115.32
+DKI Jakarta,2020-03-01,115.65
+DKI Jakarta,2020-04-01,116.17
+DKI Jakarta,2020-05-01,116.63
+DKI Jakarta,2020-06-01,117.46
+DKI Jakarta,2020-07-01,118.29
+DKI Jakarta,2020-08-01,118.97
+DKI Jakarta,2020-09-01,119.36
+DKI Jakarta,2020-10-01,119.74
+DKI Jakarta,2020-11-01,120.58
+DKI Jakarta,2020-12-01,121.68
+DKI Jakarta,2021-01-01,122.66
+DKI Jakarta,2021-02-01,123.14
+DKI Jakarta,2021-03-01,123.69
+DKI Jakarta,2021-04-01,124.16
+DKI Jakarta,2021-05-01,124.8
+DKI Jakarta,2021-06-01,125.83
+DKI Jakarta,2021-07-01,126.68
+DKI Jakarta,2021-08-01,127.29
+DKI Jakarta,2021-09-01,127.69
+DKI Jakarta,2021-10-01,128.13
+DKI Jakarta,2021-11-01,128.57
+DKI Jakarta,2021-12-01,129.34
+DKI Jakarta,2022-01-01,130.39
+DKI Jakarta,2022-02-01,130.58
+DKI Jakarta,2022-03-01,131.25
+DKI Jakarta,2022-04-01,132.07
+DKI Jakarta,2022-05-01,133.15
+DKI Jakarta,2022-06-01,134.58
+DKI Jakarta,2022-07-01,135.95
+DKI Jakarta,2022-08-01,136.97
+DKI Jakarta,2022-09-01,137.88
+DKI Jakarta,2022-10-01,138.41
+DKI Jakarta,2022-11-01,139.18
+DKI Jakarta,2022-12-01,140.24
+DKI Jakarta,2023-01-01,141.36
+DKI Jakarta,2023-02-01,141.89
+DKI Jakarta,2023-03-01,142.72
+DKI Jakarta,2023-04-01,143.73
+DKI Jakarta,2023-05-01,144.79
+DKI Jakarta,2023-06-01,145.69
+DKI Jakarta,2023-07-01,146.62
+DKI Jakarta,2023-08-01,147.31
+DKI Jakarta,2023-09-01,147.56
+DKI Jakarta,2023-10-01,148.12
+DKI Jakarta,2023-11-01,148.36
+DKI Jakarta,2023-12-01,149.46
+DKI Jakarta,2024-01-01,150.25
+DKI Jakarta,2024-02-01,150.9
+DKI Jakarta,2024-03-01,151.64
+DKI Jakarta,2024-04-01,152.14
+DKI Jakarta,2024-05-01,153.01
+DKI Jakarta,2024-06-01,154.07
+DKI Jakarta,2024-07-01,155.03
+DKI Jakarta,2024-08-01,155.42
+DKI Jakarta,2024-09-01,155.69
+DKI Jakarta,2024-10-01,156.11
+DKI Jakarta,2024-11-01,156.82
+DKI Jakarta,2024-12-01,158.27
+Jawa Barat,2018-01-01,100.49
+Jawa Barat,2018-02-01,100.81
+Jawa Barat,2018-03-01,101.44
+Jawa Barat,2018-04-01,102.08
+Jawa Barat,2018-05-01,102.59
+Jawa Barat,2018-06-01,103.53
+Jawa Barat,2018-07-01,104.28
+Jawa Barat,2018-08-01,104.61
+Jawa Barat,2018-09-01,104.93
+Jawa Barat,2018-10-01,105.48
+Jawa Barat,2018-11-01,106.11
+Jawa Barat,2018-12-01,107.07
+Jawa Barat,2019-01-01,107.8
+Jawa Barat,2019-02-01,108.18
+Jawa Barat,2019-03-01,108.73
+Jawa Barat,2019-04-01,109.34
+Jawa Barat,2019-05-01,110.02
+Jawa Barat,2019-06-01,110.59
+Jawa Barat,2019-07-01,111.13
+Jawa Barat,2019-08-01,111.68
+Jawa Barat,2019-09-01,112.09
+Jawa Barat,2019-10-01,112.42
+Jawa Barat,2019-11-01,113.11
+Jawa Barat,2019-12-01,113.95
+Jawa Barat,2020-01-01,114.71
+Jawa Barat,2020-02-01,114.93
+Jawa Barat,2020-03-01,115.56
+Jawa Barat,2020-04-01,116.09
+Jawa Barat,2020-05-01,116.68
+Jawa Barat,2020-06-01,117.65
+Jawa Barat,2020-07-01,118.4
+Jawa Barat,2020-08-01,118.8
+Jawa Barat,2020-09-01,119.14
+Jawa Barat,2020-10-01,119.56
+Jawa Barat,2020-11-01,120.36
+Jawa Barat,2020-12-01,121.57
+Jawa Barat,2021-01-01,122.54
+Jawa Barat,2021-02-01,123.13
+Jawa Barat,2021-03-01,123.57
+Jawa Barat,2021-04-01,124.27
+Jawa Barat,2021-05-01,124.98
+Jawa Barat,2021-06-01,126.28
+Jawa Barat,2021-07-01,127.12
+Jawa Barat,2021-08-01,127.69
+Jawa Barat,2021-09-01,128.26
+Jawa Barat,2021-10-01,128.52
+Jawa Barat,2021-11-01,129.37
+Jawa Barat,2021-12-01,130.7
+Jawa Barat,2022-01-01,131.42
+Jawa Barat,2022-02-01,132.12
+Jawa Barat,2022-03-01,132.91
+Jawa Barat,2022-04-01,133.8
+Jawa Barat,2022-05-01,134.7
+Jawa Barat,2022-06-01,136.31
+Jawa Barat,2022-07-01,137.61
+Jawa Barat,2022-08-01,138.8
+Jawa Barat,2022-09-01,139.7
+Jawa Barat,2022-10-01,140.2
+Jawa Barat,2022-11-01,140.97
+Jawa Barat,2022-12-01,141.72
+Jawa Barat,2023-01-01,142.57
+Jawa Barat,2023-02-01,143.14
+Jawa Barat,2023-03-01,143.94
+Jawa Barat,2023-04-01,144.96
+Jawa Barat,2023-05-01,145.65
+Jawa Barat,2023-06-01,146.85
+Jawa Barat,2023-07-01,148.13
+Jawa Barat,2023-08-01,148.84
+Jawa Barat,2023-09-01,149.03
+Jawa Barat,2023-10-01,149.66
+Jawa Barat,2023-11-01,150.54
+Jawa Barat,2023-12-01,151.92
+Jawa Barat,2024-01-01,153.15
+Jawa Barat,2024-02-01,153.61
+Jawa Barat,2024-03-01,154.17
+Jawa Barat,2024-04-01,155.07
+Jawa Barat,2024-05-01,155.98
+Jawa Barat,2024-06-01,157.14
+Jawa Barat,2024-07-01,158.42
+Jawa Barat,2024-08-01,158.82
+Jawa Barat,2024-09-01,159.6
+Jawa Barat,2024-10-01,160.28
+Jawa Barat,2024-11-01,161.15
+Jawa Barat,2024-12-01,162.45
+Jawa Tengah,2018-01-01,100.68
+Jawa Tengah,2018-02-01,100.95
+Jawa Tengah,2018-03-01,101.6
+Jawa Tengah,2018-04-01,102.04
+Jawa Tengah,2018-05-01,102.77
+Jawa Tengah,2018-06-01,103.68
+Jawa Tengah,2018-07-01,104.53
+Jawa Tengah,2018-08-01,104.9
+Jawa Tengah,2018-09-01,105.21
+Jawa Tengah,2018-10-01,105.54
+Jawa Tengah,2018-11-01,106.1
+Jawa Tengah,2018-12-01,107.0
+Jawa Tengah,2019-01-01,107.84
+Jawa Tengah,2019-02-01,108.24
+Jawa Tengah,2019-03-01,108.74
+Jawa Tengah,2019-04-01,109.15
+Jawa Tengah,2019-05-01,109.72
+Jawa Tengah,2019-06-01,110.76
+Jawa Tengah,2019-07-01,111.74
+Jawa Tengah,2019-08-01,112.6
+Jawa Tengah,2019-09-01,113.05
+Jawa Tengah,2019-10-01,113.64
+Jawa Tengah,2019-11-01,114.41
+Jawa Tengah,2019-12-01,115.29
+Jawa Tengah,2020-01-01,116.06
+Jawa Tengah,2020-02-01,116.36
+Jawa Tengah,2020-03-01,116.97
+Jawa Tengah,2020-04-01,117.47
+Jawa Tengah,2020-05-01,118.04
+Jawa Tengah,2020-06-01,118.77
+Jawa Tengah,2020-07-01,119.49
+Jawa Tengah,2020-08-01,120.07
+Jawa Tengah,2020-09-01,120.33
+Jawa Tengah,2020-10-01,121.06
+Jawa Tengah,2020-11-01,121.72
+Jawa Tengah,2020-12-01,122.75
+Jawa Tengah,2021-01-01,123.49
+Jawa Tengah,2021-02-01,123.92
+Jawa Tengah,2021-03-01,124.17
+Jawa Tengah,2021-04-01,124.81
+Jawa Tengah,2021-05-01,125.65
+Jawa Tengah,2021-06-01,126.46
+Jawa Tengah,2021-07-01,127.0
+Jawa Tengah,2021-08-01,127.6
+Jawa Tengah,2021-09-01,128.23
+Jawa Tengah,2021-10-01,128.87
+Jawa Tengah,2021-11-01,129.7
+Jawa Tengah,2021-12-01,130.78
+Jawa Tengah,2022-01-01,131.78
+Jawa Tengah,2022-02-01,132.42
+Jawa Tengah,2022-03-01,133.23
+Jawa Tengah,2022-04-01,133.85
+Jawa Tengah,2022-05-01,134.66
+Jawa Tengah,2022-06-01,136.11
+Jawa Tengah,2022-07-01,137.33
+Jawa Tengah,2022-08-01,138.25
+Jawa Tengah,2022-09-01,139.39
+Jawa Tengah,2022-10-01,140.18
+Jawa Tengah,2022-11-01,140.86
+Jawa Tengah,2022-12-01,141.9
+Jawa Tengah,2023-01-01,142.97
+Jawa Tengah,2023-02-01,143.63
+Jawa Tengah,2023-03-01,144.34
+Jawa Tengah,2023-04-01,144.99
+Jawa Tengah,2023-05-01,145.89
+Jawa Tengah,2023-06-01,147.2
+Jawa Tengah,2023-07-01,148.3
+Jawa Tengah,2023-08-01,149.12
+Jawa Tengah,2023-09-01,149.72
+Jawa Tengah,2023-10-01,150.75
+Jawa Tengah,2023-11-01,151.55
+Jawa Tengah,2023-12-01,152.89
+Jawa Tengah,2024-01-01,153.95
+Jawa Tengah,2024-02-01,154.61
+Jawa Tengah,2024-03-01,155.43
+Jawa Tengah,2024-04-01,156.53
+Jawa Tengah,2024-05-01,157.38
+Jawa Tengah,2024-06-01,158.7
+Jawa Tengah,2024-07-01,159.48
+Jawa Tengah,2024-08-01,160.17
+Jawa Tengah,2024-09-01,160.83
+Jawa Tengah,2024-10-01,161.51
+Jawa Tengah,2024-11-01,162.39
+Jawa Tengah,2024-12-01,163.88
+Jawa Timur,2018-01-01,100.69
+Jawa Timur,2018-02-01,101.17
+Jawa Timur,2018-03-01,101.9
+Jawa Timur,2018-04-01,102.47
+Jawa Timur,2018-05-01,103.32
+Jawa Timur,2018-06-01,103.99
+Jawa Timur,2018-07-01,104.47
+Jawa Timur,2018-08-01,104.87
+Jawa Timur,2018-09-01,105.18
+Jawa Timur,2018-10-01,105.46
+Jawa Timur,2018-11-01,105.91
+Jawa Timur,2018-12-01,106.58
+Jawa Timur,2019-01-01,107.26
+Jawa Timur,2019-02-01,107.7
+Jawa Timur,2019-03-01,108.21
+Jawa Timur,2019-04-01,108.53
+Jawa Timur,2019-05-01,109.13
+Jawa Timur,2019-06-01,110.04
+Jawa Timur,2019-07-01,110.8
+Jawa Timur,2019-08-01,111.27
+Jawa Timur,2019-09-01,112.02
+Jawa Timur,2019-10-01,112.55
+Jawa Timur,2019-11-01,113.35
+Jawa Timur,2019-12-01,114.14
+Jawa Timur,2020-01-01,115.07
+Jawa Timur,2020-02-01,115.23
+Jawa Timur,2020-03-01,115.85
+Jawa Timur,2020-04-01,116.14
+Jawa Timur,2020-05-01,116.53
+Jawa Timur,2020-06-01,117.32
+Jawa Timur,2020-07-01,117.99
+Jawa Timur,2020-08-01,118.78
+Jawa Timur,2020-09-01,119.55
+Jawa Timur,2020-10-01,120.26
+Jawa Timur,2020-11-01,120.81
+Jawa Timur,2020-12-01,121.74
+Jawa Timur,2021-01-01,122.74
+Jawa Timur,2021-02-01,123.17
+Jawa Timur,2021-03-01,123.79
+Jawa Timur,2021-04-01,124.31
+Jawa Timur,2021-05-01,124.85
+Jawa Timur,2021-06-01,125.88
+Jawa Timur,2021-07-01,126.77
+Jawa Timur,2021-08-01,127.25
+Jawa Timur,2021-09-01,127.81
+Jawa Timur,2021-10-01,128.39
+Jawa Timur,2021-11-01,129.11
+Jawa Timur,2021-12-01,130.23
+Jawa Timur,2022-01-01,131.01
+Jawa Timur,2022-02-01,131.57
+Jawa Timur,2022-03-01,132.37
+Jawa Timur,2022-04-01,132.91
+Jawa Timur,2022-05-01,134.04
+Jawa Timur,2022-06-01,135.41
+Jawa Timur,2022-07-01,136.34
+Jawa Timur,2022-08-01,136.92
+Jawa Timur,2022-09-01,137.88
+Jawa Timur,2022-10-01,138.52
+Jawa Timur,2022-11-01,139.2
+Jawa Timur,2022-12-01,140.12
+Jawa Timur,2023-01-01,141.05
+Jawa Timur,2023-02-01,141.75
+Jawa Timur,2023-03-01,142.32
+Jawa Timur,2023-04-01,143.21
+Jawa Timur,2023-05-01,144.25
+Jawa Timur,2023-06-01,145.45
+Jawa Timur,2023-07-01,146.63
+Jawa Timur,2023-08-01,147.4
+Jawa Timur,2023-09-01,147.87
+Jawa Timur,2023-10-01,148.28
+Jawa Timur,2023-11-01,149.25
+Jawa Timur,2023-12-01,150.66
+Jawa Timur,2024-01-01,151.48
+Jawa Timur,2024-02-01,151.85
+Jawa Timur,2024-03-01,152.62
+Jawa Timur,2024-04-01,153.35
+Jawa Timur,2024-05-01,154.5
+Jawa Timur,2024-06-01,156.03
+Jawa Timur,2024-07-01,157.0
+Jawa Timur,2024-08-01,157.62
+Jawa Timur,2024-09-01,157.82
+Jawa Timur,2024-10-01,158.56
+Jawa Timur,2024-11-01,159.34
+Jawa Timur,2024-12-01,160.17
+Sumatera Utara,2018-01-01,100.82
+Sumatera Utara,2018-02-01,101.31
+Sumatera Utara,2018-03-01,102.05
+Sumatera Utara,2018-04-01,102.77
+Sumatera Utara,2018-05-01,103.57
+Sumatera Utara,2018-06-01,104.37
+Sumatera Utara,2018-07-01,105.0
+Sumatera Utara,2018-08-01,105.71
+Sumatera Utara,2018-09-01,106.03
+Sumatera Utara,2018-10-01,106.5
+Sumatera Utara,2018-11-01,107.25
+Sumatera Utara,2018-12-01,108.05
+Sumatera Utara,2019-01-01,108.81
+Sumatera Utara,2019-02-01,109.25
+Sumatera Utara,2019-03-01,109.72
+Sumatera Utara,2019-04-01,110.32
+Sumatera Utara,2019-05-01,111.21
+Sumatera Utara,2019-06-01,112.26
+Sumatera Utara,2019-07-01,112.84
+Sumatera Utara,2019-08-01,113.53
+Sumatera Utara,2019-09-01,113.83
+Sumatera Utara,2019-10-01,114.43
+Sumatera Utara,2019-11-01,114.97
+Sumatera Utara,2019-12-01,116.01
+Sumatera Utara,2020-01-01,117.23
+Sumatera Utara,2020-02-01,117.72
+Sumatera Utara,2020-03-01,118.48
+Sumatera Utara,2020-04-01,119.12
+Sumatera Utara,2020-05-01,119.47
+Sumatera Utara,2020-06-01,120.13
+Sumatera Utara,2020-07-01,121.13
+Sumatera Utara,2020-08-01,121.69
+Sumatera Utara,2020-09-01,122.26
+Sumatera Utara,2020-10-01,122.67
+Sumatera Utara,2020-11-01,123.23
+Sumatera Utara,2020-12-01,124.3
+Sumatera Utara,2021-01-01,124.98
+Sumatera Utara,2021-02-01,125.69
+Sumatera Utara,2021-03-01,126.16
+Sumatera Utara,2021-04-01,127.06
+Sumatera Utara,2021-05-01,127.96
+Sumatera Utara,2021-06-01,128.8
+Sumatera Utara,2021-07-01,129.93
+Sumatera Utara,2021-08-01,130.6
+Sumatera Utara,2021-09-01,131.24
+Sumatera Utara,2021-10-01,132.05
+Sumatera Utara,2021-11-01,133.09
+Sumatera Utara,2021-12-01,134.36
+Sumatera Utara,2022-01-01,135.33
+Sumatera Utara,2022-02-01,135.89
+Sumatera Utara,2022-03-01,136.42
+Sumatera Utara,2022-04-01,137.38
+Sumatera Utara,2022-05-01,138.46
+Sumatera Utara,2022-06-01,140.14
+Sumatera Utara,2022-07-01,141.29
+Sumatera Utara,2022-08-01,142.35
+Sumatera Utara,2022-09-01,143.21
+Sumatera Utara,2022-10-01,144.23
+Sumatera Utara,2022-11-01,145.1
+Sumatera Utara,2022-12-01,146.34
+Sumatera Utara,2023-01-01,146.72
+Sumatera Utara,2023-02-01,147.31
+Sumatera Utara,2023-03-01,148.28
+Sumatera Utara,2023-04-01,149.19
+Sumatera Utara,2023-05-01,150.41
+Sumatera Utara,2023-06-01,151.61
+Sumatera Utara,2023-07-01,152.47
+Sumatera Utara,2023-08-01,153.21
+Sumatera Utara,2023-09-01,153.82
+Sumatera Utara,2023-10-01,154.82
+Sumatera Utara,2023-11-01,155.99
+Sumatera Utara,2023-12-01,157.23
+Sumatera Utara,2024-01-01,158.37
+Sumatera Utara,2024-02-01,158.94
+Sumatera Utara,2024-03-01,159.82
+Sumatera Utara,2024-04-01,160.09
+Sumatera Utara,2024-05-01,161.12
+Sumatera Utara,2024-06-01,162.39
+Sumatera Utara,2024-07-01,163.53
+Sumatera Utara,2024-08-01,164.35
+Sumatera Utara,2024-09-01,165.01
+Sumatera Utara,2024-10-01,165.77
+Sumatera Utara,2024-11-01,166.53
+Sumatera Utara,2024-12-01,167.71
+Sulawesi Selatan,2018-01-01,100.65
+Sulawesi Selatan,2018-02-01,101.17
+Sulawesi Selatan,2018-03-01,101.68
+Sulawesi Selatan,2018-04-01,102.46
+Sulawesi Selatan,2018-05-01,103.1
+Sulawesi Selatan,2018-06-01,103.78
+Sulawesi Selatan,2018-07-01,104.43
+Sulawesi Selatan,2018-08-01,104.91
+Sulawesi Selatan,2018-09-01,105.31
+Sulawesi Selatan,2018-10-01,105.59
+Sulawesi Selatan,2018-11-01,106.14
+Sulawesi Selatan,2018-12-01,107.04
+Sulawesi Selatan,2019-01-01,107.88
+Sulawesi Selatan,2019-02-01,108.04
+Sulawesi Selatan,2019-03-01,108.7
+Sulawesi Selatan,2019-04-01,109.59
+Sulawesi Selatan,2019-05-01,110.23
+Sulawesi Selatan,2019-06-01,111.37
+Sulawesi Selatan,2019-07-01,112.24
+Sulawesi Selatan,2019-08-01,112.77
+Sulawesi Selatan,2019-09-01,113.19
+Sulawesi Selatan,2019-10-01,113.82
+Sulawesi Selatan,2019-11-01,114.45
+Sulawesi Selatan,2019-12-01,115.43
+Sulawesi Selatan,2020-01-01,116.01
+Sulawesi Selatan,2020-02-01,116.62
+Sulawesi Selatan,2020-03-01,117.32
+Sulawesi Selatan,2020-04-01,117.62
+Sulawesi Selatan,2020-05-01,117.83
+Sulawesi Selatan,2020-06-01,118.66
+Sulawesi Selatan,2020-07-01,119.51
+Sulawesi Selatan,2020-08-01,120.11
+Sulawesi Selatan,2020-09-01,120.55
+Sulawesi Selatan,2020-10-01,121.36
+Sulawesi Selatan,2020-11-01,121.85
+Sulawesi Selatan,2020-12-01,122.91
+Sulawesi Selatan,2021-01-01,123.58
+Sulawesi Selatan,2021-02-01,123.9
+Sulawesi Selatan,2021-03-01,124.62
+Sulawesi Selatan,2021-04-01,125.23
+Sulawesi Selatan,2021-05-01,126.28
+Sulawesi Selatan,2021-06-01,127.1
+Sulawesi Selatan,2021-07-01,128.0
+Sulawesi Selatan,2021-08-01,128.91
+Sulawesi Selatan,2021-09-01,129.35
+Sulawesi Selatan,2021-10-01,129.97
+Sulawesi Selatan,2021-11-01,130.66
+Sulawesi Selatan,2021-12-01,131.81
+Sulawesi Selatan,2022-01-01,133.03
+Sulawesi Selatan,2022-02-01,133.61
+Sulawesi Selatan,2022-03-01,134.17
+Sulawesi Selatan,2022-04-01,134.89
+Sulawesi Selatan,2022-05-01,135.34
+Sulawesi Selatan,2022-06-01,136.87
+Sulawesi Selatan,2022-07-01,138.01
+Sulawesi Selatan,2022-08-01,139.02
+Sulawesi Selatan,2022-09-01,140.29
+Sulawesi Selatan,2022-10-01,140.62
+Sulawesi Selatan,2022-11-01,141.4
+Sulawesi Selatan,2022-12-01,143.04
+Sulawesi Selatan,2023-01-01,144.19
+Sulawesi Selatan,2023-02-01,144.53
+Sulawesi Selatan,2023-03-01,145.3
+Sulawesi Selatan,2023-04-01,146.15
+Sulawesi Selatan,2023-05-01,147.2
+Sulawesi Selatan,2023-06-01,148.43
+Sulawesi Selatan,2023-07-01,149.28
+Sulawesi Selatan,2023-08-01,149.97
+Sulawesi Selatan,2023-09-01,150.38
+Sulawesi Selatan,2023-10-01,151.1
+Sulawesi Selatan,2023-11-01,152.01
+Sulawesi Selatan,2023-12-01,153.05
+Sulawesi Selatan,2024-01-01,153.78
+Sulawesi Selatan,2024-02-01,154.33
+Sulawesi Selatan,2024-03-01,155.58
+Sulawesi Selatan,2024-04-01,156.62
+Sulawesi Selatan,2024-05-01,157.71
+Sulawesi Selatan,2024-06-01,159.07
+Sulawesi Selatan,2024-07-01,160.05
+Sulawesi Selatan,2024-08-01,160.96
+Sulawesi Selatan,2024-09-01,161.63
+Sulawesi Selatan,2024-10-01,162.69
+Sulawesi Selatan,2024-11-01,163.6
+Sulawesi Selatan,2024-12-01,164.64
+Bali,2018-01-01,100.66
+Bali,2018-02-01,100.9
+Bali,2018-03-01,101.6
+Bali,2018-04-01,102.12
+Bali,2018-05-01,102.66
+Bali,2018-06-01,103.45
+Bali,2018-07-01,104.04
+Bali,2018-08-01,104.25
+Bali,2018-09-01,104.63
+Bali,2018-10-01,105.12
+Bali,2018-11-01,105.88
+Bali,2018-12-01,106.67
+Bali,2019-01-01,107.5
+Bali,2019-02-01,108.0
+Bali,2019-03-01,108.6
+Bali,2019-04-01,109.44
+Bali,2019-05-01,109.92
+Bali,2019-06-01,110.87
+Bali,2019-07-01,111.55
+Bali,2019-08-01,112.06
+Bali,2019-09-01,112.51
+Bali,2019-10-01,113.1
+Bali,2019-11-01,113.83
+Bali,2019-12-01,114.64
+Bali,2020-01-01,115.36
+Bali,2020-02-01,115.85
+Bali,2020-03-01,116.34
+Bali,2020-04-01,116.62
+Bali,2020-05-01,117.2
+Bali,2020-06-01,117.84
+Bali,2020-07-01,118.53
+Bali,2020-08-01,119.15
+Bali,2020-09-01,119.78
+Bali,2020-10-01,120.5
+Bali,2020-11-01,121.25
+Bali,2020-12-01,122.45
+Bali,2021-01-01,123.47
+Bali,2021-02-01,124.18
+Bali,2021-03-01,124.78
+Bali,2021-04-01,125.59
+Bali,2021-05-01,126.48
+Bali,2021-06-01,127.67
+Bali,2021-07-01,128.63
+Bali,2021-08-01,129.42
+Bali,2021-09-01,129.94
+Bali,2021-10-01,130.52
+Bali,2021-11-01,131.27
+Bali,2021-12-01,132.3
+Bali,2022-01-01,133.27
+Bali,2022-02-01,134.03
+Bali,2022-03-01,134.47
+Bali,2022-04-01,135.42
+Bali,2022-05-01,136.25
+Bali,2022-06-01,137.46
+Bali,2022-07-01,138.7
+Bali,2022-08-01,139.66
+Bali,2022-09-01,140.54
+Bali,2022-10-01,140.94
+Bali,2022-11-01,142.13
+Bali,2022-12-01,143.24
+Bali,2023-01-01,144.24
+Bali,2023-02-01,144.81
+Bali,2023-03-01,145.37
+Bali,2023-04-01,146.33
+Bali,2023-05-01,147.3
+Bali,2023-06-01,148.74
+Bali,2023-07-01,149.92
+Bali,2023-08-01,151.02
+Bali,2023-09-01,151.69
+Bali,2023-10-01,152.37
+Bali,2023-11-01,153.14
+Bali,2023-12-01,154.29
+Bali,2024-01-01,155.17
+Bali,2024-02-01,155.44
+Bali,2024-03-01,156.29
+Bali,2024-04-01,156.94
+Bali,2024-05-01,157.92
+Bali,2024-06-01,159.65
+Bali,2024-07-01,161.01
+Bali,2024-08-01,161.8
+Bali,2024-09-01,162.53
+Bali,2024-10-01,163.38
+Bali,2024-11-01,164.15
+Bali,2024-12-01,165.26
+Papua,2018-01-01,100.79
+Papua,2018-02-01,101.17
+Papua,2018-03-01,101.91
+Papua,2018-04-01,102.69
+Papua,2018-05-01,103.46
+Papua,2018-06-01,104.4
+Papua,2018-07-01,105.19
+Papua,2018-08-01,105.8
+Papua,2018-09-01,106.38
+Papua,2018-10-01,107.16
+Papua,2018-11-01,107.87
+Papua,2018-12-01,109.13
+Papua,2019-01-01,110.2
+Papua,2019-02-01,110.76
+Papua,2019-03-01,111.36
+Papua,2019-04-01,112.35
+Papua,2019-05-01,113.36
+Papua,2019-06-01,114.35
+Papua,2019-07-01,114.99
+Papua,2019-08-01,115.75
+Papua,2019-09-01,116.24
+Papua,2019-10-01,116.78
+Papua,2019-11-01,117.55
+Papua,2019-12-01,118.59
+Papua,2020-01-01,119.69
+Papua,2020-02-01,120.31
+Papua,2020-03-01,121.35
+Papua,2020-04-01,122.14
+Papua,2020-05-01,122.67
+Papua,2020-06-01,123.61
+Papua,2020-07-01,124.38
+Papua,2020-08-01,125.13
+Papua,2020-09-01,125.62
+Papua,2020-10-01,126.35
+Papua,2020-11-01,127.25
+Papua,2020-12-01,128.4
+Papua,2021-01-01,129.35
+Papua,2021-02-01,129.83
+Papua,2021-03-01,130.6
+Papua,2021-04-01,131.39
+Papua,2021-05-01,132.34
+Papua,2021-06-01,133.67
+Papua,2021-07-01,134.85
+Papua,2021-08-01,135.58
+Papua,2021-09-01,136.47
+Papua,2021-10-01,137.08
+Papua,2021-11-01,138.14
+Papua,2021-12-01,139.37
+Papua,2022-01-01,140.74
+Papua,2022-02-01,141.32
+Papua,2022-03-01,142.16
+Papua,2022-04-01,143.02
+Papua,2022-05-01,143.98
+Papua,2022-06-01,145.62
+Papua,2022-07-01,147.17
+Papua,2022-08-01,148.57
+Papua,2022-09-01,149.53
+Papua,2022-10-01,150.33
+Papua,2022-11-01,151.46
+Papua,2022-12-01,153.14
+Papua,2023-01-01,154.17
+Papua,2023-02-01,155.17
+Papua,2023-03-01,156.01
+Papua,2023-04-01,157.23
+Papua,2023-05-01,158.54
+Papua,2023-06-01,159.89
+Papua,2023-07-01,161.27
+Papua,2023-08-01,162.07
+Papua,2023-09-01,162.87
+Papua,2023-10-01,163.88
+Papua,2023-11-01,165.06
+Papua,2023-12-01,166.66
+Papua,2024-01-01,167.62
+Papua,2024-02-01,168.49
+Papua,2024-03-01,169.72
+Papua,2024-04-01,170.43
+Papua,2024-05-01,171.69
+Papua,2024-06-01,173.3
+Papua,2024-07-01,174.14
+Papua,2024-08-01,175.51
+Papua,2024-09-01,176.36
+Papua,2024-10-01,177.59
+Papua,2024-11-01,178.71
+Papua,2024-12-01,180.3
